@@ -1,0 +1,46 @@
+{
+  "name": "dmpolin-enterprises",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official website for Dmpolin Enterprises — Connecting ventures, empowering communities, inspiring growth… beyond the horizon.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint --max-warnings=0",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "@tailwindcss/aspect-ratio": "^0.4.2",
+    "@tailwindcss/forms": "^0.5.10",
+    "@tailwindcss/typography": "^0.5.16",
+    "next": "15.4.2",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.2.1",
+    "@types/react": "^19.1.10",
+    "@types/react-dom": "^19.1.7",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^8.48.0",
+    "eslint-config-next": "15.4.2",
+    "postcss": "^8.5.6",
+    "prettier": "^3.0.0",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.6.2"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "keywords": [
+    "Next.js",
+    "TailwindCSS",
+    "React",
+    "Corporate Website",
+    "Dmpolin Enterprises"
+  ],
+  "author": "Dmpolin Enterprises",
+  "license": "MIT"
+}
